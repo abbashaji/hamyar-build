@@ -15,7 +15,18 @@ acceptance_timeout_s: 600  # per acceptance command
 
 # Extra globs that cells may never touch. Always protected, no need to list:
 #   cells/**  blueprint.yaml  BLUEPRINT.md  tools/**  .github/**  acceptance/**  docs/decisions.md
-protected_paths: []
+protected_paths:
+  - spec/**                      # the frozen specification (spec/VERSION); a spec change is an owner commit
+  - docs/source/**
+  - docs/owner-decisions.md
+  - docs/SPEC-STATUS.md
+  - docs/opid-aliases.txt
+  - docs/adr/**                  # PB-1, PB-2: human records
+  - docs/PLANNER.md              # the planner and auditor protocol
+  - docs/phase/**                # auditor verdicts
+  - scripts/plan_status.py
+  - scripts/test_plan_status.py
+  - build/dod/**                 # definition-of-done records are signed by a human (BR10)
 
 # Shared files that only ONE cell may touch (lock files, package manifests, route registries).
 # Example:  pyproject.toml: C-000
