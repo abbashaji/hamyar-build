@@ -1,0 +1,4 @@
+source: github.com/abbashaji/hamyar
+commit: 2f1b0a6569a3ec0f666e959bbe15b792833c6af3
+status: frozen copy for the build. Cells never edit spec/**; a spec change is an owner commit that updates this file.
+authority order when parts disagree: see docs/SPEC-STATUS.md (rules for build cells), then docs/owner-decisions.md
